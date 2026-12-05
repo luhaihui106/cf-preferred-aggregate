@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-05T14:32:09Z",
+  "generated_at": "2026-12-05T22:23:37Z",
   "ordering": "catalogue round-robin; original source ranks",
   "policy_version": "upstream-preferred-v1",
   "records": [
     {
-      "address": "104.18.189.61",
+      "address": "104.17.55.97",
       "carrier_claim_sources": {},
       "carrier_claims": [],
       "carrier_conflict": false,
@@ -15,21 +15,21 @@
       "port": null,
       "provenance": [
         {
-          "address": "104.18.189.61",
+          "address": "104.17.55.97",
           "carrier_claim": "general",
           "carrier_verified": false,
           "csv_rank": 1,
-          "endpoint_url": "https://raw.githubusercontent.com/ymyuuu/IPDB/e92e82e56f29560fe57ab4ce9b4e22b19fa9cd6a/BestCF/bestcfv4.txt",
-          "fetched_at": "2026-12-05T14:32:08Z",
+          "endpoint_url": "https://raw.githubusercontent.com/ymyuuu/IPDB/e8d7441eed80847b4f57ae64fbd13b5e32400963/BestCF/bestcfv4.txt",
+          "fetched_at": "2026-12-05T22:23:36Z",
           "measurement_time": null,
           "metrics": {
             "download_speed": {
               "unit": "MB/s",
-              "value": "8.78"
+              "value": "39.37"
             },
             "latency": {
               "unit": null,
-              "value": "198.68"
+              "value": "55.74"
             },
             "loss": {
               "unit": "ratio",
@@ -61,7 +61,7 @@
           "selection": "published bestcf shortlist matched to CSV; other rows candidate only",
           "shortlist_rank": 1,
           "source_id": "ipdb-v4",
-          "source_revision": "e92e82e56f29560fe57ab4ce9b4e22b19fa9cd6a",
+          "source_revision": "e8d7441eed80847b4f57ae64fbd13b5e32400963",
           "upstream_preferred": true
         }
       ],
@@ -123,9 +123,11 @@
           "probe_viewpoint": null,
           "provider_id": "ipdb",
           "quality": {
-            "eligible": true,
+            "eligible": false,
             "level": "upstream-preferred/unverified",
-            "reasons": [],
+            "reasons": [
+              "source_not_fresh"
+            ],
             "warnings": [
               "unknown_measurement_time",
               "unknown_probe_viewpoint"
@@ -141,10 +143,12 @@
       ],
       "quality": {
         "authenticated_proxy_health": "not tested",
-        "eligible": true,
+        "eligible": false,
         "level": "upstream-preferred/unverified",
         "policy_version": "upstream-preferred-v1",
-        "reasons": [],
+        "reasons": [
+          "source_not_fresh"
+        ],
         "warnings": [
           "unknown_measurement_time",
           "unknown_probe_viewpoint"
@@ -167,7 +171,7 @@
           "carrier_claim": "general",
           "carrier_verified": false,
           "endpoint_url": "https://ip.164746.xyz/ipTop10.html",
-          "fetched_at": "2026-12-05T14:32:09Z",
+          "fetched_at": "2026-12-05T22:23:36Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://github.com/ZhiXuanWang/cf-speed-dns",
@@ -234,7 +238,7 @@
           "carrier_claim": "cmcc",
           "carrier_verified": false,
           "endpoint_url": "https://cf.090227.xyz/cmcc",
-          "fetched_at": "2026-12-05T14:32:09Z",
+          "fetched_at": "2026-12-05T22:23:36Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://cf.090227.xyz/",
@@ -301,7 +305,7 @@
           "carrier_claim": "cu",
           "carrier_verified": false,
           "endpoint_url": "https://cf.090227.xyz/cu",
-          "fetched_at": "2026-12-05T14:32:09Z",
+          "fetched_at": "2026-12-05T22:23:37Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://cf.090227.xyz/",
@@ -368,7 +372,7 @@
           "carrier_claim": "ct",
           "carrier_verified": false,
           "endpoint_url": "https://cf.090227.xyz/ct",
-          "fetched_at": "2026-12-05T14:32:09Z",
+          "fetched_at": "2026-12-05T22:23:37Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://cf.090227.xyz/",
@@ -414,7 +418,7 @@
       }
     },
     {
-      "address": "104.18.179.29",
+      "address": "104.17.53.20",
       "carrier_claim_sources": {},
       "carrier_claims": [],
       "carrier_conflict": false,
@@ -425,21 +429,21 @@
       "port": null,
       "provenance": [
         {
-          "address": "104.18.179.29",
+          "address": "104.17.53.20",
           "carrier_claim": "general",
           "carrier_verified": false,
           "csv_rank": 2,
-          "endpoint_url": "https://raw.githubusercontent.com/ymyuuu/IPDB/e92e82e56f29560fe57ab4ce9b4e22b19fa9cd6a/BestCF/bestcfv4.txt",
-          "fetched_at": "2026-12-05T14:32:08Z",
+          "endpoint_url": "https://raw.githubusercontent.com/ymyuuu/IPDB/e8d7441eed80847b4f57ae64fbd13b5e32400963/BestCF/bestcfv4.txt",
+          "fetched_at": "2026-12-05T22:23:36Z",
           "measurement_time": null,
           "metrics": {
             "download_speed": {
               "unit": "MB/s",
-              "value": "7.35"
+              "value": "37.56"
             },
             "latency": {
               "unit": null,
-              "value": "198.83"
+              "value": "55.55"
             },
             "loss": {
               "unit": "ratio",
@@ -471,7 +475,7 @@
           "selection": "published bestcf shortlist matched to CSV; other rows candidate only",
           "shortlist_rank": 2,
           "source_id": "ipdb-v4",
-          "source_revision": "e92e82e56f29560fe57ab4ce9b4e22b19fa9cd6a",
+          "source_revision": "e8d7441eed80847b4f57ae64fbd13b5e32400963",
           "upstream_preferred": true
         }
       ],
@@ -503,7 +507,7 @@
           "carrier_claim": "general",
           "carrier_verified": false,
           "endpoint_url": "https://ip.164746.xyz/ipTop10.html",
-          "fetched_at": "2026-12-05T14:32:09Z",
+          "fetched_at": "2026-12-05T22:23:36Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://github.com/ZhiXuanWang/cf-speed-dns",
@@ -570,7 +574,7 @@
           "carrier_claim": "cmcc",
           "carrier_verified": false,
           "endpoint_url": "https://cf.090227.xyz/cmcc",
-          "fetched_at": "2026-12-05T14:32:09Z",
+          "fetched_at": "2026-12-05T22:23:36Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://cf.090227.xyz/",
@@ -637,7 +641,7 @@
           "carrier_claim": "cu",
           "carrier_verified": false,
           "endpoint_url": "https://cf.090227.xyz/cu",
-          "fetched_at": "2026-12-05T14:32:09Z",
+          "fetched_at": "2026-12-05T22:23:37Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://cf.090227.xyz/",
@@ -704,7 +708,7 @@
           "carrier_claim": "ct",
           "carrier_verified": false,
           "endpoint_url": "https://cf.090227.xyz/ct",
-          "fetched_at": "2026-12-05T14:32:09Z",
+          "fetched_at": "2026-12-05T22:23:37Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://cf.090227.xyz/",
@@ -750,7 +754,7 @@
       }
     },
     {
-      "address": "104.18.82.136",
+      "address": "104.17.114.100",
       "carrier_claim_sources": {},
       "carrier_claims": [],
       "carrier_conflict": false,
@@ -761,21 +765,21 @@
       "port": null,
       "provenance": [
         {
-          "address": "104.18.82.136",
+          "address": "104.17.114.100",
           "carrier_claim": "general",
           "carrier_verified": false,
           "csv_rank": 3,
-          "endpoint_url": "https://raw.githubusercontent.com/ymyuuu/IPDB/e92e82e56f29560fe57ab4ce9b4e22b19fa9cd6a/BestCF/bestcfv4.txt",
-          "fetched_at": "2026-12-05T14:32:08Z",
+          "endpoint_url": "https://raw.githubusercontent.com/ymyuuu/IPDB/e8d7441eed80847b4f57ae64fbd13b5e32400963/BestCF/bestcfv4.txt",
+          "fetched_at": "2026-12-05T22:23:36Z",
           "measurement_time": null,
           "metrics": {
             "download_speed": {
               "unit": "MB/s",
-              "value": "4.91"
+              "value": "32.59"
             },
             "latency": {
               "unit": null,
-              "value": "211.63"
+              "value": "55.48"
             },
             "loss": {
               "unit": "ratio",
@@ -807,7 +811,7 @@
           "selection": "published bestcf shortlist matched to CSV; other rows candidate only",
           "shortlist_rank": 3,
           "source_id": "ipdb-v4",
-          "source_revision": "e92e82e56f29560fe57ab4ce9b4e22b19fa9cd6a",
+          "source_revision": "e8d7441eed80847b4f57ae64fbd13b5e32400963",
           "upstream_preferred": true
         }
       ],
@@ -845,7 +849,7 @@
           "carrier_claim": "cmcc",
           "carrier_verified": false,
           "endpoint_url": "https://cf.090227.xyz/cmcc",
-          "fetched_at": "2026-12-05T14:32:09Z",
+          "fetched_at": "2026-12-05T22:23:36Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://cf.090227.xyz/",
@@ -912,7 +916,7 @@
           "carrier_claim": "cu",
           "carrier_verified": false,
           "endpoint_url": "https://cf.090227.xyz/cu",
-          "fetched_at": "2026-12-05T14:32:09Z",
+          "fetched_at": "2026-12-05T22:23:37Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://cf.090227.xyz/",
@@ -979,7 +983,7 @@
           "carrier_claim": "ct",
           "carrier_verified": false,
           "endpoint_url": "https://cf.090227.xyz/ct",
-          "fetched_at": "2026-12-05T14:32:09Z",
+          "fetched_at": "2026-12-05T22:23:37Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://cf.090227.xyz/",
@@ -1025,7 +1029,7 @@
       }
     },
     {
-      "address": "162.159.136.103",
+      "address": "104.17.191.224",
       "carrier_claim_sources": {},
       "carrier_claims": [],
       "carrier_conflict": false,
@@ -1036,21 +1040,21 @@
       "port": null,
       "provenance": [
         {
-          "address": "162.159.136.103",
+          "address": "104.17.191.224",
           "carrier_claim": "general",
           "carrier_verified": false,
           "csv_rank": 4,
-          "endpoint_url": "https://raw.githubusercontent.com/ymyuuu/IPDB/e92e82e56f29560fe57ab4ce9b4e22b19fa9cd6a/BestCF/bestcfv4.txt",
-          "fetched_at": "2026-12-05T14:32:08Z",
+          "endpoint_url": "https://raw.githubusercontent.com/ymyuuu/IPDB/e8d7441eed80847b4f57ae64fbd13b5e32400963/BestCF/bestcfv4.txt",
+          "fetched_at": "2026-12-05T22:23:36Z",
           "measurement_time": null,
           "metrics": {
             "download_speed": {
               "unit": "MB/s",
-              "value": "4.18"
+              "value": "32.18"
             },
             "latency": {
               "unit": null,
-              "value": "212.47"
+              "value": "55.80"
             },
             "loss": {
               "unit": "ratio",
@@ -1082,7 +1086,7 @@
           "selection": "published bestcf shortlist matched to CSV; other rows candidate only",
           "shortlist_rank": 4,
           "source_id": "ipdb-v4",
-          "source_revision": "e92e82e56f29560fe57ab4ce9b4e22b19fa9cd6a",
+          "source_revision": "e8d7441eed80847b4f57ae64fbd13b5e32400963",
           "upstream_preferred": true
         }
       ],
@@ -1120,7 +1124,7 @@
           "carrier_claim": "cmcc",
           "carrier_verified": false,
           "endpoint_url": "https://cf.090227.xyz/cmcc",
-          "fetched_at": "2026-12-05T14:32:09Z",
+          "fetched_at": "2026-12-05T22:23:36Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://cf.090227.xyz/",
@@ -1187,7 +1191,7 @@
           "carrier_claim": "cu",
           "carrier_verified": false,
           "endpoint_url": "https://cf.090227.xyz/cu",
-          "fetched_at": "2026-12-05T14:32:09Z",
+          "fetched_at": "2026-12-05T22:23:37Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://cf.090227.xyz/",
@@ -1254,7 +1258,7 @@
           "carrier_claim": "ct",
           "carrier_verified": false,
           "endpoint_url": "https://cf.090227.xyz/ct",
-          "fetched_at": "2026-12-05T14:32:09Z",
+          "fetched_at": "2026-12-05T22:23:37Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://cf.090227.xyz/",
@@ -1300,7 +1304,7 @@
       }
     },
     {
-      "address": "104.18.182.113",
+      "address": "104.18.47.11",
       "carrier_claim_sources": {},
       "carrier_claims": [],
       "carrier_conflict": false,
@@ -1311,21 +1315,21 @@
       "port": null,
       "provenance": [
         {
-          "address": "104.18.182.113",
+          "address": "104.18.47.11",
           "carrier_claim": "general",
           "carrier_verified": false,
           "csv_rank": 5,
-          "endpoint_url": "https://raw.githubusercontent.com/ymyuuu/IPDB/e92e82e56f29560fe57ab4ce9b4e22b19fa9cd6a/BestCF/bestcfv4.txt",
-          "fetched_at": "2026-12-05T14:32:08Z",
+          "endpoint_url": "https://raw.githubusercontent.com/ymyuuu/IPDB/e8d7441eed80847b4f57ae64fbd13b5e32400963/BestCF/bestcfv4.txt",
+          "fetched_at": "2026-12-05T22:23:36Z",
           "measurement_time": null,
           "metrics": {
             "download_speed": {
               "unit": "MB/s",
-              "value": "2.91"
+              "value": "29.85"
             },
             "latency": {
               "unit": null,
-              "value": "198.63"
+              "value": "56.03"
             },
             "loss": {
               "unit": "ratio",
@@ -1357,7 +1361,7 @@
           "selection": "published bestcf shortlist matched to CSV; other rows candidate only",
           "shortlist_rank": 5,
           "source_id": "ipdb-v4",
-          "source_revision": "e92e82e56f29560fe57ab4ce9b4e22b19fa9cd6a",
+          "source_revision": "e8d7441eed80847b4f57ae64fbd13b5e32400963",
           "upstream_preferred": true
         }
       ],
@@ -1395,7 +1399,7 @@
           "carrier_claim": "cmcc",
           "carrier_verified": false,
           "endpoint_url": "https://cf.090227.xyz/cmcc",
-          "fetched_at": "2026-12-05T14:32:09Z",
+          "fetched_at": "2026-12-05T22:23:36Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://cf.090227.xyz/",
@@ -1441,7 +1445,7 @@
       }
     },
     {
-      "address": "104.27.54.27",
+      "address": "104.17.115.34",
       "carrier_claim_sources": {},
       "carrier_claims": [],
       "carrier_conflict": false,
@@ -1452,21 +1456,21 @@
       "port": null,
       "provenance": [
         {
-          "address": "104.27.54.27",
+          "address": "104.17.115.34",
           "carrier_claim": "general",
           "carrier_verified": false,
           "csv_rank": 6,
-          "endpoint_url": "https://raw.githubusercontent.com/ymyuuu/IPDB/e92e82e56f29560fe57ab4ce9b4e22b19fa9cd6a/BestCF/bestcfv4.txt",
-          "fetched_at": "2026-12-05T14:32:08Z",
+          "endpoint_url": "https://raw.githubusercontent.com/ymyuuu/IPDB/e8d7441eed80847b4f57ae64fbd13b5e32400963/BestCF/bestcfv4.txt",
+          "fetched_at": "2026-12-05T22:23:36Z",
           "measurement_time": null,
           "metrics": {
             "download_speed": {
               "unit": "MB/s",
-              "value": "2.61"
+              "value": "29.44"
             },
             "latency": {
               "unit": null,
-              "value": "212.04"
+              "value": "55.47"
             },
             "loss": {
               "unit": "ratio",
@@ -1498,7 +1502,7 @@
           "selection": "published bestcf shortlist matched to CSV; other rows candidate only",
           "shortlist_rank": 6,
           "source_id": "ipdb-v4",
-          "source_revision": "e92e82e56f29560fe57ab4ce9b4e22b19fa9cd6a",
+          "source_revision": "e8d7441eed80847b4f57ae64fbd13b5e32400963",
           "upstream_preferred": true
         }
       ],
@@ -1536,7 +1540,7 @@
           "carrier_claim": "cmcc",
           "carrier_verified": false,
           "endpoint_url": "https://cf.090227.xyz/cmcc",
-          "fetched_at": "2026-12-05T14:32:09Z",
+          "fetched_at": "2026-12-05T22:23:36Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://cf.090227.xyz/",
@@ -1582,7 +1586,7 @@
       }
     },
     {
-      "address": "172.67.100.103",
+      "address": "104.17.213.211",
       "carrier_claim_sources": {},
       "carrier_claims": [],
       "carrier_conflict": false,
@@ -1593,21 +1597,21 @@
       "port": null,
       "provenance": [
         {
-          "address": "172.67.100.103",
+          "address": "104.17.213.211",
           "carrier_claim": "general",
           "carrier_verified": false,
           "csv_rank": 7,
-          "endpoint_url": "https://raw.githubusercontent.com/ymyuuu/IPDB/e92e82e56f29560fe57ab4ce9b4e22b19fa9cd6a/BestCF/bestcfv4.txt",
-          "fetched_at": "2026-12-05T14:32:08Z",
+          "endpoint_url": "https://raw.githubusercontent.com/ymyuuu/IPDB/e8d7441eed80847b4f57ae64fbd13b5e32400963/BestCF/bestcfv4.txt",
+          "fetched_at": "2026-12-05T22:23:36Z",
           "measurement_time": null,
           "metrics": {
             "download_speed": {
               "unit": "MB/s",
-              "value": "1.66"
+              "value": "27.53"
             },
             "latency": {
               "unit": null,
-              "value": "197.51"
+              "value": "55.65"
             },
             "loss": {
               "unit": "ratio",
@@ -1639,7 +1643,7 @@
           "selection": "published bestcf shortlist matched to CSV; other rows candidate only",
           "shortlist_rank": 7,
           "source_id": "ipdb-v4",
-          "source_revision": "e92e82e56f29560fe57ab4ce9b4e22b19fa9cd6a",
+          "source_revision": "e8d7441eed80847b4f57ae64fbd13b5e32400963",
           "upstream_preferred": true
         }
       ],
@@ -1677,7 +1681,7 @@
           "carrier_claim": "cmcc",
           "carrier_verified": false,
           "endpoint_url": "https://cf.090227.xyz/cmcc",
-          "fetched_at": "2026-12-05T14:32:09Z",
+          "fetched_at": "2026-12-05T22:23:36Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://cf.090227.xyz/",
@@ -1723,7 +1727,7 @@
       }
     },
     {
-      "address": "104.21.227.246",
+      "address": "104.17.222.212",
       "carrier_claim_sources": {},
       "carrier_claims": [],
       "carrier_conflict": false,
@@ -1734,21 +1738,21 @@
       "port": null,
       "provenance": [
         {
-          "address": "104.21.227.246",
+          "address": "104.17.222.212",
           "carrier_claim": "general",
           "carrier_verified": false,
           "csv_rank": 8,
-          "endpoint_url": "https://raw.githubusercontent.com/ymyuuu/IPDB/e92e82e56f29560fe57ab4ce9b4e22b19fa9cd6a/BestCF/bestcfv4.txt",
-          "fetched_at": "2026-12-05T14:32:08Z",
+          "endpoint_url": "https://raw.githubusercontent.com/ymyuuu/IPDB/e8d7441eed80847b4f57ae64fbd13b5e32400963/BestCF/bestcfv4.txt",
+          "fetched_at": "2026-12-05T22:23:36Z",
           "measurement_time": null,
           "metrics": {
             "download_speed": {
               "unit": "MB/s",
-              "value": "1.63"
+              "value": "25.81"
             },
             "latency": {
               "unit": null,
-              "value": "199.39"
+              "value": "56.25"
             },
             "loss": {
               "unit": "ratio",
@@ -1780,7 +1784,7 @@
           "selection": "published bestcf shortlist matched to CSV; other rows candidate only",
           "shortlist_rank": 8,
           "source_id": "ipdb-v4",
-          "source_revision": "e92e82e56f29560fe57ab4ce9b4e22b19fa9cd6a",
+          "source_revision": "e8d7441eed80847b4f57ae64fbd13b5e32400963",
           "upstream_preferred": true
         }
       ],
@@ -1818,7 +1822,7 @@
           "carrier_claim": "cmcc",
           "carrier_verified": false,
           "endpoint_url": "https://cf.090227.xyz/cmcc",
-          "fetched_at": "2026-12-05T14:32:09Z",
+          "fetched_at": "2026-12-05T22:23:36Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://cf.090227.xyz/",
@@ -1864,7 +1868,7 @@
       }
     },
     {
-      "address": "104.24.155.189",
+      "address": "104.19.57.230",
       "carrier_claim_sources": {},
       "carrier_claims": [],
       "carrier_conflict": false,
@@ -1875,21 +1879,21 @@
       "port": null,
       "provenance": [
         {
-          "address": "104.24.155.189",
+          "address": "104.19.57.230",
           "carrier_claim": "general",
           "carrier_verified": false,
           "csv_rank": 9,
-          "endpoint_url": "https://raw.githubusercontent.com/ymyuuu/IPDB/e92e82e56f29560fe57ab4ce9b4e22b19fa9cd6a/BestCF/bestcfv4.txt",
-          "fetched_at": "2026-12-05T14:32:08Z",
+          "endpoint_url": "https://raw.githubusercontent.com/ymyuuu/IPDB/e8d7441eed80847b4f57ae64fbd13b5e32400963/BestCF/bestcfv4.txt",
+          "fetched_at": "2026-12-05T22:23:36Z",
           "measurement_time": null,
           "metrics": {
             "download_speed": {
               "unit": "MB/s",
-              "value": "1.39"
+              "value": "5.80"
             },
             "latency": {
               "unit": null,
-              "value": "200.08"
+              "value": "56.38"
             },
             "loss": {
               "unit": "ratio",
@@ -1921,7 +1925,7 @@
           "selection": "published bestcf shortlist matched to CSV; other rows candidate only",
           "shortlist_rank": 9,
           "source_id": "ipdb-v4",
-          "source_revision": "e92e82e56f29560fe57ab4ce9b4e22b19fa9cd6a",
+          "source_revision": "e8d7441eed80847b4f57ae64fbd13b5e32400963",
           "upstream_preferred": true
         }
       ],
@@ -1938,7 +1942,7 @@
       }
     },
     {
-      "address": "104.21.26.44",
+      "address": "104.19.53.37",
       "carrier_claim_sources": {},
       "carrier_claims": [],
       "carrier_conflict": false,
@@ -1949,21 +1953,21 @@
       "port": null,
       "provenance": [
         {
-          "address": "104.21.26.44",
+          "address": "104.19.53.37",
           "carrier_claim": "general",
           "carrier_verified": false,
           "csv_rank": 10,
-          "endpoint_url": "https://raw.githubusercontent.com/ymyuuu/IPDB/e92e82e56f29560fe57ab4ce9b4e22b19fa9cd6a/BestCF/bestcfv4.txt",
-          "fetched_at": "2026-12-05T14:32:08Z",
+          "endpoint_url": "https://raw.githubusercontent.com/ymyuuu/IPDB/e8d7441eed80847b4f57ae64fbd13b5e32400963/BestCF/bestcfv4.txt",
+          "fetched_at": "2026-12-05T22:23:36Z",
           "measurement_time": null,
           "metrics": {
             "download_speed": {
               "unit": "MB/s",
-              "value": "1.17"
+              "value": "1.65"
             },
             "latency": {
               "unit": null,
-              "value": "196.99"
+              "value": "55.74"
             },
             "loss": {
               "unit": "ratio",
@@ -1995,7 +1999,7 @@
           "selection": "published bestcf shortlist matched to CSV; other rows candidate only",
           "shortlist_rank": 10,
           "source_id": "ipdb-v4",
-          "source_revision": "e92e82e56f29560fe57ab4ce9b4e22b19fa9cd6a",
+          "source_revision": "e8d7441eed80847b4f57ae64fbd13b5e32400963",
           "upstream_preferred": true
         }
       ],
