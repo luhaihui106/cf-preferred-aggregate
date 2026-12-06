@@ -1,6 +1,6 @@
 {
   "adapter_count": 6,
-  "attempted_at": "2026-12-06T04:03:35Z",
+  "attempted_at": "2026-12-06T13:44:12Z",
   "candidate_counts": {
     "all-v4": 28,
     "all-v6": 72
@@ -15,7 +15,7 @@
     "version": "source-claimed-v1"
   },
   "cloudflare_ranges": {
-    "fetched_at": "2026-12-06T04:03:35Z",
+    "fetched_at": "2026-12-06T13:44:12Z",
     "networks": {
       "4": [
         "173.245.48.0/20",
@@ -47,10 +47,10 @@
     "state": "fresh"
   },
   "collection_ok": true,
-  "completed_at": "2026-12-06T04:03:37Z",
+  "completed_at": "2026-12-06T13:44:13Z",
   "contributing_provider_count": 3,
   "counts": {
-    "all-v4": 28,
+    "all-v4": 18,
     "all-v6": 0,
     "cmcc-v4": 8,
     "cmcc-v6": 0,
@@ -58,44 +58,46 @@
     "ct-v6": 0,
     "cu-v4": 4,
     "cu-v6": 0,
-    "general-v4": 12,
+    "general-v4": 2,
     "general-v6": 0
   },
-  "dataset_generated_at": "2026-12-06T04:03:37Z",
+  "dataset_generated_at": "2026-12-06T13:44:13Z",
   "dataset_valid_until": "2026-12-07T04:03:36Z",
-  "excluded_records": 72,
+  "excluded_records": 82,
   "exclusion_reasons": {
     "invalid_packet_evidence": 72,
     "not_upstream_preferred": 62,
     "positive_loss": 72,
+    "source_not_fresh": 82,
     "zero_speed": 72
   },
   "file_sha256": {
-    "all-v4.txt": "991463cc16123156f249f0abf06cc07f2ba577460c871decc08bf7c37bc8a9cf",
+    "all-v4.txt": "a89c82a2c43c6dd115ed638e1cde6a24f4e957d38815b7616cd6faac96e5b2a5",
     "all-v6.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "candidates-v4.txt": "991463cc16123156f249f0abf06cc07f2ba577460c871decc08bf7c37bc8a9cf",
     "candidates-v6.txt": "0613cfbafb30ed803f438ee26bb2e2d35a736aab547f649ea801296c4c7b28d6",
-    "candidates.json": "3e305b15067a8d0f4ac05601c1fc52e09f106e4fec53a9388b47fe553c217c47",
+    "candidates.json": "ac4bed566011347c4a9d841c722e98afab089519f41b1ac5e159e4ca8198dc73",
     "cmcc-v4.txt": "2cd76fbdc91926ab72daebfdb1fa9e1e54ff0216f3bdd6aa33d95f9ae8862431",
     "cmcc-v6.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "ct-v4.txt": "742a39b7837037615bca71ae54e3788bfe02f87c4ad23ee366ddf71b7bdb6016",
     "ct-v6.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "cu-v4.txt": "9123c1d345940ab2fab414290393be0e2c251d4277a3900d1838a2bccff52622",
     "cu-v6.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "general-v4.txt": "a22997d64a8ad57db0fd0fbeeef8678bfdfcae5c723656b7e16b65a9e6aa213d",
+    "general-v4.txt": "7df88414a628177189fd535e6176996eb90fb2a4b84fe9a750e34b4b23a1a672",
     "general-v6.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "last-good-candidates.json": "3e305b15067a8d0f4ac05601c1fc52e09f106e4fec53a9388b47fe553c217c47",
     "policy.json": "7352a7c944030c92ff0c6497634b4d6ac45b65e0722a41beaab10417cf15bf91",
-    "recommended-v4.txt": "991463cc16123156f249f0abf06cc07f2ba577460c871decc08bf7c37bc8a9cf",
+    "recommended-v4.txt": "a89c82a2c43c6dd115ed638e1cde6a24f4e957d38815b7616cd6faac96e5b2a5",
     "recommended-v6.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "records.json": "44104e11bb03189361d9512d42c697301f150e4f605c0e4fcbe60053539d08d1",
-    "sources.json": "4503b2aa8b18a485fbbe6ee85d90199573cdb00048f52c0fe72ac7978018e19e"
+    "records.json": "7edfea5756e818f44e612e51b0b730db5bb15062e0797352dcd29aa13d9aac0b",
+    "sources.json": "c61d4c0507cb371333df0ec98ce4ab432785efa9fe680b42e64bc3733fa151c8"
   },
-  "fresh_provider_count": 3,
+  "fresh_provider_count": 2,
   "independently_verified_records": 0,
   "observation_exclusion_reasons": {
     "invalid_packet_evidence": 72,
     "positive_loss": 72,
+    "source_not_fresh": 82,
     "zero_speed": 72
   },
   "policy_version": "upstream-preferred-v1",
@@ -112,19 +114,19 @@
     "unknown_sent": 18,
     "unknown_speed": 18
   },
-  "recommendation_state": "upstream-preferred",
-  "recommendation_valid_until": "2026-12-07T04:03:36Z",
-  "recommended_provider_count": 3,
+  "recommendation_state": "degraded",
+  "recommendation_valid_until": "2026-12-07T13:44:12Z",
+  "recommended_provider_count": 2,
   "schema_version": 3,
   "sources": {
     "cf-speed-dns-v4": {
       "accepted_rows": 2,
-      "attempted_at": "2026-12-06T04:03:35Z",
+      "attempted_at": "2026-12-06T13:44:12Z",
       "carrier": "general",
       "default_eligible_records": 2,
       "exclusion_reasons": {},
       "family": 4,
-      "fetched_at": "2026-12-06T04:03:37Z",
+      "fetched_at": "2026-12-06T13:44:12Z",
       "id": "cf-speed-dns-v4",
       "input_rows": 2,
       "kind": "published_preferred_shortlist",
@@ -155,12 +157,12 @@
     },
     "cmliussss-cmcc": {
       "accepted_rows": 8,
-      "attempted_at": "2026-12-06T04:03:35Z",
+      "attempted_at": "2026-12-06T13:44:12Z",
       "carrier": "cmcc",
       "default_eligible_records": 8,
       "exclusion_reasons": {},
       "family": 4,
-      "fetched_at": "2026-12-06T04:03:37Z",
+      "fetched_at": "2026-12-06T13:44:12Z",
       "id": "cmliussss-cmcc",
       "input_rows": 8,
       "kind": "provider_labelled_candidates",
@@ -191,12 +193,12 @@
     },
     "cmliussss-ct": {
       "accepted_rows": 4,
-      "attempted_at": "2026-12-06T04:03:35Z",
+      "attempted_at": "2026-12-06T13:44:12Z",
       "carrier": "ct",
       "default_eligible_records": 4,
       "exclusion_reasons": {},
       "family": 4,
-      "fetched_at": "2026-12-06T04:03:37Z",
+      "fetched_at": "2026-12-06T13:44:13Z",
       "id": "cmliussss-ct",
       "input_rows": 6,
       "kind": "provider_labelled_candidates",
@@ -227,12 +229,12 @@
     },
     "cmliussss-cu": {
       "accepted_rows": 4,
-      "attempted_at": "2026-12-06T04:03:35Z",
+      "attempted_at": "2026-12-06T13:44:12Z",
       "carrier": "cu",
       "default_eligible_records": 4,
       "exclusion_reasons": {},
       "family": 4,
-      "fetched_at": "2026-12-06T04:03:37Z",
+      "fetched_at": "2026-12-06T13:44:13Z",
       "id": "cmliussss-cu",
       "input_rows": 4,
       "kind": "provider_labelled_candidates",
@@ -263,10 +265,13 @@
     },
     "ipdb-v4": {
       "accepted_rows": 10,
-      "attempted_at": "2026-12-06T04:03:35Z",
+      "attempted_at": "2026-12-06T13:44:12Z",
       "carrier": "general",
-      "default_eligible_records": 10,
-      "exclusion_reasons": {},
+      "default_eligible_records": 0,
+      "error": "ValueError",
+      "exclusion_reasons": {
+        "source_not_fresh": 10
+      },
       "family": 4,
       "fetched_at": "2026-12-06T04:03:36Z",
       "id": "ipdb-v4",
@@ -291,25 +296,27 @@
         "unknown_measurement_time": 10,
         "unknown_probe_viewpoint": 10
       },
-      "recommended_observations": 10,
+      "recommended_observations": 0,
       "rejected_rows": 0,
       "resolved_url": "https://raw.githubusercontent.com/ymyuuu/IPDB/0c9f0b6b0cbe2cb9d10c4c734db33927f610998c/BestCF/bestcfv4.txt",
       "selection_policy": "full CSV with same-revision shortlist annotation v2",
       "shortlist_path": "BestCF/bestcfv4.txt",
       "source_published_at": "2026-12-06T03:20:36Z",
       "source_revision": "0c9f0b6b0cbe2cb9d10c4c734db33927f610998c",
-      "state": "fresh",
+      "state": "stale",
       "terms_decision": "repository MIT with original notice; underlying data rights not warranted",
       "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestCF/bestcfv4.txt"
     },
     "ipdb-v6": {
       "accepted_rows": 72,
-      "attempted_at": "2026-12-06T04:03:35Z",
+      "attempted_at": "2026-12-06T13:44:12Z",
       "carrier": "general",
       "default_eligible_records": 0,
+      "error": "ValueError",
       "exclusion_reasons": {
         "invalid_packet_evidence": 72,
         "positive_loss": 72,
+        "source_not_fresh": 72,
         "zero_speed": 72
       },
       "family": 6,
@@ -344,12 +351,12 @@
       "shortlist_path": "BestCF/bestcfv6.txt",
       "source_published_at": "2026-12-06T03:20:36Z",
       "source_revision": "0c9f0b6b0cbe2cb9d10c4c734db33927f610998c",
-      "state": "fresh",
+      "state": "stale",
       "terms_decision": "repository MIT with original notice; underlying data rights not warranted",
       "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestCF/bestcfv6.txt"
     }
   },
   "stale_max_seconds": 86400,
-  "state": "fresh",
+  "state": "partial",
   "usable": true
 }
