@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:35:26Z",
+  "generated_at": "2026-12-21T02:22:34Z",
   "ordering": "catalogue round-robin; original source ranks",
   "policy_version": "upstream-preferred-v1",
   "records": [
@@ -49,9 +49,11 @@
           "probe_viewpoint": null,
           "provider_id": "ipdb",
           "quality": {
-            "eligible": true,
+            "eligible": false,
             "level": "upstream-preferred/unverified",
-            "reasons": [],
+            "reasons": [
+              "source_not_fresh"
+            ],
             "warnings": [
               "unknown_measurement_time",
               "unknown_probe_viewpoint"
@@ -67,10 +69,12 @@
       ],
       "quality": {
         "authenticated_proxy_health": "not tested",
-        "eligible": true,
+        "eligible": false,
         "level": "upstream-preferred/unverified",
         "policy_version": "upstream-preferred-v1",
-        "reasons": [],
+        "reasons": [
+          "source_not_fresh"
+        ],
         "warnings": [
           "unknown_measurement_time",
           "unknown_probe_viewpoint"
@@ -126,6 +130,7 @@
             "eligible": false,
             "level": "upstream-preferred/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -147,6 +152,7 @@
         "level": "upstream-preferred/unverified",
         "policy_version": "upstream-preferred-v1",
         "reasons": [
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -171,7 +177,7 @@
           "carrier_claim": "general",
           "carrier_verified": false,
           "endpoint_url": "https://ip.164746.xyz/ipTop10.html",
-          "fetched_at": "2026-12-20T22:35:26Z",
+          "fetched_at": "2026-12-21T02:22:34Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://github.com/ZhiXuanWang/cf-speed-dns",
@@ -238,7 +244,7 @@
           "carrier_claim": "cmcc",
           "carrier_verified": false,
           "endpoint_url": "https://cf.090227.xyz/cmcc",
-          "fetched_at": "2026-12-20T22:35:26Z",
+          "fetched_at": "2026-12-21T02:22:34Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://cf.090227.xyz/",
@@ -305,7 +311,7 @@
           "carrier_claim": "cu",
           "carrier_verified": false,
           "endpoint_url": "https://cf.090227.xyz/cu",
-          "fetched_at": "2026-12-20T22:35:26Z",
+          "fetched_at": "2026-12-21T02:22:34Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://cf.090227.xyz/",
@@ -372,7 +378,7 @@
           "carrier_claim": "ct",
           "carrier_verified": false,
           "endpoint_url": "https://cf.090227.xyz/ct",
-          "fetched_at": "2026-12-20T22:35:26Z",
+          "fetched_at": "2026-12-21T02:22:34Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://cf.090227.xyz/",
@@ -463,9 +469,11 @@
           "probe_viewpoint": null,
           "provider_id": "ipdb",
           "quality": {
-            "eligible": true,
+            "eligible": false,
             "level": "upstream-preferred/unverified",
-            "reasons": [],
+            "reasons": [
+              "source_not_fresh"
+            ],
             "warnings": [
               "unknown_measurement_time",
               "unknown_probe_viewpoint"
@@ -481,10 +489,12 @@
       ],
       "quality": {
         "authenticated_proxy_health": "not tested",
-        "eligible": true,
+        "eligible": false,
         "level": "upstream-preferred/unverified",
         "policy_version": "upstream-preferred-v1",
-        "reasons": [],
+        "reasons": [
+          "source_not_fresh"
+        ],
         "warnings": [
           "unknown_measurement_time",
           "unknown_probe_viewpoint"
@@ -540,6 +550,7 @@
             "eligible": false,
             "level": "upstream-preferred/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -561,6 +572,7 @@
         "level": "upstream-preferred/unverified",
         "policy_version": "upstream-preferred-v1",
         "reasons": [
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -570,7 +582,7 @@
       }
     },
     {
-      "address": "104.18.33.105",
+      "address": "104.18.33.195",
       "carrier_claim_sources": {},
       "carrier_claims": [],
       "carrier_conflict": false,
@@ -581,11 +593,11 @@
       "port": null,
       "provenance": [
         {
-          "address": "104.18.33.105",
+          "address": "104.18.33.195",
           "carrier_claim": "general",
           "carrier_verified": false,
           "endpoint_url": "https://ip.164746.xyz/ipTop10.html",
-          "fetched_at": "2026-12-20T22:35:26Z",
+          "fetched_at": "2026-12-21T02:22:34Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://github.com/ZhiXuanWang/cf-speed-dns",
@@ -652,7 +664,7 @@
           "carrier_claim": "cmcc",
           "carrier_verified": false,
           "endpoint_url": "https://cf.090227.xyz/cmcc",
-          "fetched_at": "2026-12-20T22:35:26Z",
+          "fetched_at": "2026-12-21T02:22:34Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://cf.090227.xyz/",
@@ -719,7 +731,7 @@
           "carrier_claim": "cu",
           "carrier_verified": false,
           "endpoint_url": "https://cf.090227.xyz/cu",
-          "fetched_at": "2026-12-20T22:35:26Z",
+          "fetched_at": "2026-12-21T02:22:34Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://cf.090227.xyz/",
@@ -786,7 +798,7 @@
           "carrier_claim": "ct",
           "carrier_verified": false,
           "endpoint_url": "https://cf.090227.xyz/ct",
-          "fetched_at": "2026-12-20T22:35:26Z",
+          "fetched_at": "2026-12-21T02:22:34Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://cf.090227.xyz/",
@@ -877,9 +889,11 @@
           "probe_viewpoint": null,
           "provider_id": "ipdb",
           "quality": {
-            "eligible": true,
+            "eligible": false,
             "level": "upstream-preferred/unverified",
-            "reasons": [],
+            "reasons": [
+              "source_not_fresh"
+            ],
             "warnings": [
               "unknown_measurement_time",
               "unknown_probe_viewpoint"
@@ -895,10 +909,12 @@
       ],
       "quality": {
         "authenticated_proxy_health": "not tested",
-        "eligible": true,
+        "eligible": false,
         "level": "upstream-preferred/unverified",
         "policy_version": "upstream-preferred-v1",
-        "reasons": [],
+        "reasons": [
+          "source_not_fresh"
+        ],
         "warnings": [
           "unknown_measurement_time",
           "unknown_probe_viewpoint"
@@ -954,6 +970,7 @@
             "eligible": false,
             "level": "upstream-preferred/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -975,6 +992,7 @@
         "level": "upstream-preferred/unverified",
         "policy_version": "upstream-preferred-v1",
         "reasons": [
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -984,7 +1002,7 @@
       }
     },
     {
-      "address": "172.64.153.37",
+      "address": "172.64.146.77",
       "carrier_claim_sources": {},
       "carrier_claims": [],
       "carrier_conflict": false,
@@ -995,11 +1013,11 @@
       "port": null,
       "provenance": [
         {
-          "address": "172.64.153.37",
+          "address": "172.64.146.77",
           "carrier_claim": "general",
           "carrier_verified": false,
           "endpoint_url": "https://ip.164746.xyz/ipTop10.html",
-          "fetched_at": "2026-12-20T22:35:26Z",
+          "fetched_at": "2026-12-21T02:22:34Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://github.com/ZhiXuanWang/cf-speed-dns",
@@ -1066,7 +1084,7 @@
           "carrier_claim": "cmcc",
           "carrier_verified": false,
           "endpoint_url": "https://cf.090227.xyz/cmcc",
-          "fetched_at": "2026-12-20T22:35:26Z",
+          "fetched_at": "2026-12-21T02:22:34Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://cf.090227.xyz/",
@@ -1133,7 +1151,7 @@
           "carrier_claim": "cu",
           "carrier_verified": false,
           "endpoint_url": "https://cf.090227.xyz/cu",
-          "fetched_at": "2026-12-20T22:35:26Z",
+          "fetched_at": "2026-12-21T02:22:34Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://cf.090227.xyz/",
@@ -1200,7 +1218,7 @@
           "carrier_claim": "ct",
           "carrier_verified": false,
           "endpoint_url": "https://cf.090227.xyz/ct",
-          "fetched_at": "2026-12-20T22:35:26Z",
+          "fetched_at": "2026-12-21T02:22:34Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://cf.090227.xyz/",
@@ -1291,9 +1309,11 @@
           "probe_viewpoint": null,
           "provider_id": "ipdb",
           "quality": {
-            "eligible": true,
+            "eligible": false,
             "level": "upstream-preferred/unverified",
-            "reasons": [],
+            "reasons": [
+              "source_not_fresh"
+            ],
             "warnings": [
               "unknown_measurement_time",
               "unknown_probe_viewpoint"
@@ -1309,10 +1329,12 @@
       ],
       "quality": {
         "authenticated_proxy_health": "not tested",
-        "eligible": true,
+        "eligible": false,
         "level": "upstream-preferred/unverified",
         "policy_version": "upstream-preferred-v1",
-        "reasons": [],
+        "reasons": [
+          "source_not_fresh"
+        ],
         "warnings": [
           "unknown_measurement_time",
           "unknown_probe_viewpoint"
@@ -1368,6 +1390,7 @@
             "eligible": false,
             "level": "upstream-preferred/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -1389,6 +1412,7 @@
         "level": "upstream-preferred/unverified",
         "policy_version": "upstream-preferred-v1",
         "reasons": [
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -1398,7 +1422,7 @@
       }
     },
     {
-      "address": "172.64.153.146",
+      "address": "104.18.33.49",
       "carrier_claim_sources": {},
       "carrier_claims": [],
       "carrier_conflict": false,
@@ -1409,11 +1433,11 @@
       "port": null,
       "provenance": [
         {
-          "address": "172.64.153.146",
+          "address": "104.18.33.49",
           "carrier_claim": "general",
           "carrier_verified": false,
           "endpoint_url": "https://ip.164746.xyz/ipTop10.html",
-          "fetched_at": "2026-12-20T22:35:26Z",
+          "fetched_at": "2026-12-21T02:22:34Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://github.com/ZhiXuanWang/cf-speed-dns",
@@ -1480,7 +1504,7 @@
           "carrier_claim": "cmcc",
           "carrier_verified": false,
           "endpoint_url": "https://cf.090227.xyz/cmcc",
-          "fetched_at": "2026-12-20T22:35:26Z",
+          "fetched_at": "2026-12-21T02:22:34Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://cf.090227.xyz/",
@@ -1547,7 +1571,7 @@
           "carrier_claim": "cu",
           "carrier_verified": false,
           "endpoint_url": "https://cf.090227.xyz/cu",
-          "fetched_at": "2026-12-20T22:35:26Z",
+          "fetched_at": "2026-12-21T02:22:34Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://cf.090227.xyz/",
@@ -1614,7 +1638,7 @@
           "carrier_claim": "ct",
           "carrier_verified": false,
           "endpoint_url": "https://cf.090227.xyz/ct",
-          "fetched_at": "2026-12-20T22:35:26Z",
+          "fetched_at": "2026-12-21T02:22:34Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://cf.090227.xyz/",
@@ -1705,9 +1729,11 @@
           "probe_viewpoint": null,
           "provider_id": "ipdb",
           "quality": {
-            "eligible": true,
+            "eligible": false,
             "level": "upstream-preferred/unverified",
-            "reasons": [],
+            "reasons": [
+              "source_not_fresh"
+            ],
             "warnings": [
               "unknown_measurement_time",
               "unknown_probe_viewpoint"
@@ -1723,10 +1749,12 @@
       ],
       "quality": {
         "authenticated_proxy_health": "not tested",
-        "eligible": true,
+        "eligible": false,
         "level": "upstream-preferred/unverified",
         "policy_version": "upstream-preferred-v1",
-        "reasons": [],
+        "reasons": [
+          "source_not_fresh"
+        ],
         "warnings": [
           "unknown_measurement_time",
           "unknown_probe_viewpoint"
@@ -1782,6 +1810,7 @@
             "eligible": false,
             "level": "upstream-preferred/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -1803,6 +1832,7 @@
         "level": "upstream-preferred/unverified",
         "policy_version": "upstream-preferred-v1",
         "reasons": [
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -1812,7 +1842,7 @@
       }
     },
     {
-      "address": "104.18.34.202",
+      "address": "104.18.43.109",
       "carrier_claim_sources": {},
       "carrier_claims": [],
       "carrier_conflict": false,
@@ -1823,11 +1853,11 @@
       "port": null,
       "provenance": [
         {
-          "address": "104.18.34.202",
+          "address": "104.18.43.109",
           "carrier_claim": "general",
           "carrier_verified": false,
           "endpoint_url": "https://ip.164746.xyz/ipTop10.html",
-          "fetched_at": "2026-12-20T22:35:26Z",
+          "fetched_at": "2026-12-21T02:22:34Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://github.com/ZhiXuanWang/cf-speed-dns",
@@ -1894,7 +1924,7 @@
           "carrier_claim": "cmcc",
           "carrier_verified": false,
           "endpoint_url": "https://cf.090227.xyz/cmcc",
-          "fetched_at": "2026-12-20T22:35:26Z",
+          "fetched_at": "2026-12-21T02:22:34Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://cf.090227.xyz/",
@@ -1985,9 +2015,11 @@
           "probe_viewpoint": null,
           "provider_id": "ipdb",
           "quality": {
-            "eligible": true,
+            "eligible": false,
             "level": "upstream-preferred/unverified",
-            "reasons": [],
+            "reasons": [
+              "source_not_fresh"
+            ],
             "warnings": [
               "unknown_measurement_time",
               "unknown_probe_viewpoint"
@@ -2003,10 +2035,12 @@
       ],
       "quality": {
         "authenticated_proxy_health": "not tested",
-        "eligible": true,
+        "eligible": false,
         "level": "upstream-preferred/unverified",
         "policy_version": "upstream-preferred-v1",
-        "reasons": [],
+        "reasons": [
+          "source_not_fresh"
+        ],
         "warnings": [
           "unknown_measurement_time",
           "unknown_probe_viewpoint"
@@ -2062,6 +2096,7 @@
             "eligible": false,
             "level": "upstream-preferred/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -2083,6 +2118,7 @@
         "level": "upstream-preferred/unverified",
         "policy_version": "upstream-preferred-v1",
         "reasons": [
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -2092,7 +2128,7 @@
       }
     },
     {
-      "address": "172.64.145.0",
+      "address": "104.18.38.67",
       "carrier_claim_sources": {},
       "carrier_claims": [],
       "carrier_conflict": false,
@@ -2103,11 +2139,11 @@
       "port": null,
       "provenance": [
         {
-          "address": "172.64.145.0",
+          "address": "104.18.38.67",
           "carrier_claim": "general",
           "carrier_verified": false,
           "endpoint_url": "https://ip.164746.xyz/ipTop10.html",
-          "fetched_at": "2026-12-20T22:35:26Z",
+          "fetched_at": "2026-12-21T02:22:34Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://github.com/ZhiXuanWang/cf-speed-dns",
@@ -2174,7 +2210,7 @@
           "carrier_claim": "cmcc",
           "carrier_verified": false,
           "endpoint_url": "https://cf.090227.xyz/cmcc",
-          "fetched_at": "2026-12-20T22:35:26Z",
+          "fetched_at": "2026-12-21T02:22:34Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://cf.090227.xyz/",
@@ -2265,9 +2301,11 @@
           "probe_viewpoint": null,
           "provider_id": "ipdb",
           "quality": {
-            "eligible": true,
+            "eligible": false,
             "level": "upstream-preferred/unverified",
-            "reasons": [],
+            "reasons": [
+              "source_not_fresh"
+            ],
             "warnings": [
               "unknown_measurement_time",
               "unknown_probe_viewpoint"
@@ -2283,10 +2321,12 @@
       ],
       "quality": {
         "authenticated_proxy_health": "not tested",
-        "eligible": true,
+        "eligible": false,
         "level": "upstream-preferred/unverified",
         "policy_version": "upstream-preferred-v1",
-        "reasons": [],
+        "reasons": [
+          "source_not_fresh"
+        ],
         "warnings": [
           "unknown_measurement_time",
           "unknown_probe_viewpoint"
@@ -2342,6 +2382,7 @@
             "eligible": false,
             "level": "upstream-preferred/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -2363,6 +2404,7 @@
         "level": "upstream-preferred/unverified",
         "policy_version": "upstream-preferred-v1",
         "reasons": [
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -2372,7 +2414,7 @@
       }
     },
     {
-      "address": "172.64.153.155",
+      "address": "172.64.157.174",
       "carrier_claim_sources": {},
       "carrier_claims": [],
       "carrier_conflict": false,
@@ -2383,11 +2425,11 @@
       "port": null,
       "provenance": [
         {
-          "address": "172.64.153.155",
+          "address": "172.64.157.174",
           "carrier_claim": "general",
           "carrier_verified": false,
           "endpoint_url": "https://ip.164746.xyz/ipTop10.html",
-          "fetched_at": "2026-12-20T22:35:26Z",
+          "fetched_at": "2026-12-21T02:22:34Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://github.com/ZhiXuanWang/cf-speed-dns",
@@ -2454,7 +2496,7 @@
           "carrier_claim": "cmcc",
           "carrier_verified": false,
           "endpoint_url": "https://cf.090227.xyz/cmcc",
-          "fetched_at": "2026-12-20T22:35:26Z",
+          "fetched_at": "2026-12-21T02:22:34Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://cf.090227.xyz/",
@@ -2545,9 +2587,11 @@
           "probe_viewpoint": null,
           "provider_id": "ipdb",
           "quality": {
-            "eligible": true,
+            "eligible": false,
             "level": "upstream-preferred/unverified",
-            "reasons": [],
+            "reasons": [
+              "source_not_fresh"
+            ],
             "warnings": [
               "unknown_measurement_time",
               "unknown_probe_viewpoint"
@@ -2563,10 +2607,12 @@
       ],
       "quality": {
         "authenticated_proxy_health": "not tested",
-        "eligible": true,
+        "eligible": false,
         "level": "upstream-preferred/unverified",
         "policy_version": "upstream-preferred-v1",
-        "reasons": [],
+        "reasons": [
+          "source_not_fresh"
+        ],
         "warnings": [
           "unknown_measurement_time",
           "unknown_probe_viewpoint"
@@ -2622,6 +2668,7 @@
             "eligible": false,
             "level": "upstream-preferred/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -2643,6 +2690,7 @@
         "level": "upstream-preferred/unverified",
         "policy_version": "upstream-preferred-v1",
         "reasons": [
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -2652,7 +2700,7 @@
       }
     },
     {
-      "address": "104.18.33.240",
+      "address": "172.64.148.236",
       "carrier_claim_sources": {},
       "carrier_claims": [],
       "carrier_conflict": false,
@@ -2663,11 +2711,11 @@
       "port": null,
       "provenance": [
         {
-          "address": "104.18.33.240",
+          "address": "172.64.148.236",
           "carrier_claim": "general",
           "carrier_verified": false,
           "endpoint_url": "https://ip.164746.xyz/ipTop10.html",
-          "fetched_at": "2026-12-20T22:35:26Z",
+          "fetched_at": "2026-12-21T02:22:34Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://github.com/ZhiXuanWang/cf-speed-dns",
@@ -2734,7 +2782,7 @@
           "carrier_claim": "cmcc",
           "carrier_verified": false,
           "endpoint_url": "https://cf.090227.xyz/cmcc",
-          "fetched_at": "2026-12-20T22:35:26Z",
+          "fetched_at": "2026-12-21T02:22:34Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://cf.090227.xyz/",
@@ -2825,9 +2873,11 @@
           "probe_viewpoint": null,
           "provider_id": "ipdb",
           "quality": {
-            "eligible": true,
+            "eligible": false,
             "level": "upstream-preferred/unverified",
-            "reasons": [],
+            "reasons": [
+              "source_not_fresh"
+            ],
             "warnings": [
               "unknown_measurement_time",
               "unknown_probe_viewpoint"
@@ -2843,10 +2893,12 @@
       ],
       "quality": {
         "authenticated_proxy_health": "not tested",
-        "eligible": true,
+        "eligible": false,
         "level": "upstream-preferred/unverified",
         "policy_version": "upstream-preferred-v1",
-        "reasons": [],
+        "reasons": [
+          "source_not_fresh"
+        ],
         "warnings": [
           "unknown_measurement_time",
           "unknown_probe_viewpoint"
@@ -2902,6 +2954,7 @@
             "eligible": false,
             "level": "upstream-preferred/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -2923,6 +2976,7 @@
         "level": "upstream-preferred/unverified",
         "policy_version": "upstream-preferred-v1",
         "reasons": [
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -2932,7 +2986,7 @@
       }
     },
     {
-      "address": "172.64.150.241",
+      "address": "104.18.37.205",
       "carrier_claim_sources": {},
       "carrier_claims": [],
       "carrier_conflict": false,
@@ -2943,11 +2997,11 @@
       "port": null,
       "provenance": [
         {
-          "address": "172.64.150.241",
+          "address": "104.18.37.205",
           "carrier_claim": "general",
           "carrier_verified": false,
           "endpoint_url": "https://ip.164746.xyz/ipTop10.html",
-          "fetched_at": "2026-12-20T22:35:26Z",
+          "fetched_at": "2026-12-21T02:22:34Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://github.com/ZhiXuanWang/cf-speed-dns",
@@ -3038,9 +3092,11 @@
           "probe_viewpoint": null,
           "provider_id": "ipdb",
           "quality": {
-            "eligible": true,
+            "eligible": false,
             "level": "upstream-preferred/unverified",
-            "reasons": [],
+            "reasons": [
+              "source_not_fresh"
+            ],
             "warnings": [
               "unknown_measurement_time",
               "unknown_probe_viewpoint"
@@ -3056,10 +3112,12 @@
       ],
       "quality": {
         "authenticated_proxy_health": "not tested",
-        "eligible": true,
+        "eligible": false,
         "level": "upstream-preferred/unverified",
         "policy_version": "upstream-preferred-v1",
-        "reasons": [],
+        "reasons": [
+          "source_not_fresh"
+        ],
         "warnings": [
           "unknown_measurement_time",
           "unknown_probe_viewpoint"
@@ -3115,6 +3173,7 @@
             "eligible": false,
             "level": "upstream-preferred/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -3136,6 +3195,7 @@
         "level": "upstream-preferred/unverified",
         "policy_version": "upstream-preferred-v1",
         "reasons": [
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -3145,7 +3205,7 @@
       }
     },
     {
-      "address": "104.18.35.172",
+      "address": "172.64.153.155",
       "carrier_claim_sources": {},
       "carrier_claims": [],
       "carrier_conflict": false,
@@ -3156,11 +3216,11 @@
       "port": null,
       "provenance": [
         {
-          "address": "104.18.35.172",
+          "address": "172.64.153.155",
           "carrier_claim": "general",
           "carrier_verified": false,
           "endpoint_url": "https://ip.164746.xyz/ipTop10.html",
-          "fetched_at": "2026-12-20T22:35:26Z",
+          "fetched_at": "2026-12-21T02:22:34Z",
           "measurement_time": null,
           "metrics": {},
           "origin": "https://github.com/ZhiXuanWang/cf-speed-dns",
@@ -3254,6 +3314,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -3277,6 +3338,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -3335,6 +3397,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -3358,6 +3421,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -3416,6 +3480,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -3439,6 +3504,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -3497,6 +3563,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -3520,6 +3587,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -3578,6 +3646,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -3601,6 +3670,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -3659,6 +3729,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -3682,6 +3753,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -3740,6 +3812,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -3763,6 +3836,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -3821,6 +3895,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -3844,6 +3919,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -3902,6 +3978,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -3925,6 +4002,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -3983,6 +4061,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -4006,6 +4085,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -4064,6 +4144,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -4087,6 +4168,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -4145,6 +4227,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -4168,6 +4251,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -4226,6 +4310,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -4249,6 +4334,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -4307,6 +4393,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -4330,6 +4417,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -4388,6 +4476,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -4411,6 +4500,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -4469,6 +4559,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -4492,6 +4583,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -4550,6 +4642,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -4573,6 +4666,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -4631,6 +4725,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -4654,6 +4749,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -4712,6 +4808,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -4735,6 +4832,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -4793,6 +4891,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -4816,6 +4915,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -4874,6 +4974,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -4897,6 +4998,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -4955,6 +5057,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -4978,6 +5081,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -5036,6 +5140,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -5059,6 +5164,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -5117,6 +5223,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -5140,6 +5247,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -5198,6 +5306,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -5221,6 +5330,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -5279,6 +5389,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -5302,6 +5413,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -5360,6 +5472,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -5383,6 +5496,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -5441,6 +5555,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -5464,6 +5579,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -5522,6 +5638,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -5545,6 +5662,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -5603,6 +5721,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -5626,6 +5745,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -5684,6 +5804,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -5707,6 +5828,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -5765,6 +5887,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -5788,6 +5911,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -5846,6 +5970,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -5869,6 +5994,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -5927,6 +6053,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -5950,6 +6077,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -6008,6 +6136,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -6031,6 +6160,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -6089,6 +6219,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -6112,6 +6243,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -6170,6 +6302,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -6193,6 +6326,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -6251,6 +6385,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -6274,6 +6409,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -6332,6 +6468,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -6355,6 +6492,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -6413,6 +6551,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -6436,6 +6575,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -6494,6 +6634,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -6517,6 +6658,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -6575,6 +6717,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -6598,6 +6741,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -6656,6 +6800,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -6679,6 +6824,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -6737,6 +6883,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -6760,6 +6907,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -6818,6 +6966,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -6841,6 +6990,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -6899,6 +7049,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -6922,6 +7073,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -6980,6 +7132,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -7003,6 +7156,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -7061,6 +7215,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -7084,6 +7239,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -7142,6 +7298,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -7165,6 +7322,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -7223,6 +7381,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -7246,6 +7405,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -7304,6 +7464,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -7327,6 +7488,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -7385,6 +7547,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -7408,6 +7571,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -7466,6 +7630,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -7489,6 +7654,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -7547,6 +7713,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -7570,6 +7737,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -7628,6 +7796,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -7651,6 +7820,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -7709,6 +7879,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -7732,6 +7903,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -7790,6 +7962,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -7813,6 +7986,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -7871,6 +8045,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -7894,6 +8069,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -7952,6 +8128,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -7975,6 +8152,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -8033,6 +8211,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -8056,6 +8235,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -8114,6 +8294,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -8137,6 +8318,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -8195,6 +8377,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -8218,6 +8401,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -8276,6 +8460,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -8299,6 +8484,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -8357,6 +8543,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -8380,6 +8567,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -8438,6 +8626,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -8461,6 +8650,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -8519,6 +8709,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -8542,6 +8733,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -8600,6 +8792,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -8623,6 +8816,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -8681,6 +8875,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -8704,6 +8899,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -8762,6 +8958,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -8785,6 +8982,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -8843,6 +9041,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -8866,6 +9065,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -8924,6 +9124,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -8947,6 +9148,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -9005,6 +9207,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -9028,6 +9231,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -9086,6 +9290,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -9109,6 +9314,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -9167,6 +9373,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -9190,6 +9397,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -9248,6 +9456,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -9271,6 +9480,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -9329,6 +9539,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -9352,6 +9563,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -9410,6 +9622,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -9433,6 +9646,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -9491,6 +9705,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -9514,6 +9729,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -9572,6 +9788,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -9595,6 +9812,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -9653,6 +9871,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -9676,6 +9895,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -9734,6 +9954,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -9757,6 +9978,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -9815,6 +10037,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -9838,6 +10061,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -9896,6 +10120,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -9919,6 +10144,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -9977,6 +10203,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -10000,6 +10227,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -10058,6 +10286,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -10081,6 +10310,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -10139,6 +10369,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -10162,6 +10393,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -10220,6 +10452,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -10243,6 +10476,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -10301,6 +10535,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -10324,6 +10559,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -10382,6 +10618,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -10405,6 +10642,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -10463,6 +10701,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -10486,6 +10725,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -10544,6 +10784,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -10567,6 +10808,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -10625,6 +10867,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -10648,6 +10891,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -10706,6 +10950,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -10729,6 +10974,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -10787,6 +11033,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -10810,6 +11057,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -10868,6 +11116,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -10891,6 +11140,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -10949,6 +11199,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -10972,6 +11223,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -11030,6 +11282,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -11053,6 +11306,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -11111,6 +11365,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -11134,6 +11389,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -11192,6 +11448,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -11215,6 +11472,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -11273,6 +11531,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -11296,6 +11555,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -11354,6 +11614,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -11377,6 +11638,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -11435,6 +11697,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -11458,6 +11721,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -11516,6 +11780,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -11539,6 +11804,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -11597,6 +11863,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -11620,6 +11887,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -11678,6 +11946,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -11701,6 +11970,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -11759,6 +12029,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -11782,6 +12053,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -11840,6 +12112,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -11863,6 +12136,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -11921,6 +12195,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -11944,6 +12219,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -12002,6 +12278,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -12025,6 +12302,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -12083,6 +12361,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -12106,6 +12385,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -12164,6 +12444,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -12187,6 +12468,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -12245,6 +12527,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -12268,6 +12551,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -12326,6 +12610,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -12349,6 +12634,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -12407,6 +12693,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -12430,6 +12717,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -12488,6 +12776,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -12511,6 +12800,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -12569,6 +12859,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -12592,6 +12883,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -12650,6 +12942,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -12673,6 +12966,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -12731,6 +13025,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -12754,6 +13049,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -12812,6 +13108,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -12835,6 +13132,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -12893,6 +13191,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -12916,6 +13215,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -12974,6 +13274,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -12997,6 +13298,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -13055,6 +13357,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -13078,6 +13381,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -13136,6 +13440,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -13159,6 +13464,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -13217,6 +13523,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -13240,6 +13547,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -13298,6 +13606,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -13321,6 +13630,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -13379,6 +13689,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -13402,6 +13713,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -13460,6 +13772,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -13483,6 +13796,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -13541,6 +13855,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -13564,6 +13879,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -13622,6 +13938,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -13645,6 +13962,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -13703,6 +14021,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -13726,6 +14045,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -13784,6 +14104,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -13807,6 +14128,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -13865,6 +14187,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -13888,6 +14211,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -13946,6 +14270,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -13969,6 +14294,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -14027,6 +14353,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -14050,6 +14377,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -14108,6 +14436,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -14131,6 +14460,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -14189,6 +14519,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -14212,6 +14543,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -14270,6 +14602,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -14293,6 +14626,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -14351,6 +14685,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -14374,6 +14709,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -14432,6 +14768,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -14455,6 +14792,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -14513,6 +14851,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -14536,6 +14875,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -14594,6 +14934,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -14617,6 +14958,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -14675,6 +15017,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -14698,6 +15041,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -14756,6 +15100,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -14779,6 +15124,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -14837,6 +15183,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -14860,6 +15207,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -14918,6 +15266,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -14941,6 +15290,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -14999,6 +15349,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -15022,6 +15373,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -15080,6 +15432,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -15103,6 +15456,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -15161,6 +15515,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -15184,6 +15539,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -15242,6 +15598,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -15265,6 +15622,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -15323,6 +15681,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -15346,6 +15705,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -15404,6 +15764,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -15427,6 +15788,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -15485,6 +15847,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -15508,6 +15871,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -15566,6 +15930,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -15589,6 +15954,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -15647,6 +16013,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -15670,6 +16037,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -15728,6 +16096,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -15751,6 +16120,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -15809,6 +16179,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -15832,6 +16203,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -15890,6 +16262,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -15913,6 +16286,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -15971,6 +16345,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -15994,6 +16369,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -16052,6 +16428,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -16075,6 +16452,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -16133,6 +16511,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -16156,6 +16535,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -16214,6 +16594,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -16237,6 +16618,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -16295,6 +16677,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -16318,6 +16701,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -16376,6 +16760,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -16399,6 +16784,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -16457,6 +16843,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -16480,6 +16867,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -16538,6 +16926,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -16561,6 +16950,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -16619,6 +17009,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -16642,6 +17033,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -16700,6 +17092,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -16723,6 +17116,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -16781,6 +17175,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -16804,6 +17199,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -16862,6 +17258,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -16885,6 +17282,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -16943,6 +17341,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -16966,6 +17365,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -17024,6 +17424,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -17047,6 +17448,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -17105,6 +17507,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -17128,6 +17531,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -17186,6 +17590,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -17209,6 +17614,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -17267,6 +17673,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -17290,6 +17697,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -17348,6 +17756,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -17371,6 +17780,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -17429,6 +17839,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -17452,6 +17863,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -17510,6 +17922,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -17533,6 +17946,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -17591,6 +18005,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -17614,6 +18029,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -17672,6 +18088,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -17695,6 +18112,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -17753,6 +18171,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -17776,6 +18195,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -17834,6 +18254,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -17857,6 +18278,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -17915,6 +18337,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -17938,6 +18361,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -17996,6 +18420,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -18019,6 +18444,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -18077,6 +18503,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -18100,6 +18527,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -18158,6 +18586,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -18181,6 +18610,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -18239,6 +18669,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -18262,6 +18693,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -18320,6 +18752,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -18343,6 +18776,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -18401,6 +18835,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -18424,6 +18859,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -18482,6 +18918,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -18505,6 +18942,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -18563,6 +19001,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -18586,6 +19025,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -18644,6 +19084,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -18667,6 +19108,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -18725,6 +19167,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -18748,6 +19191,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -18806,6 +19250,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -18829,6 +19274,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -18887,6 +19333,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -18910,6 +19357,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -18968,6 +19416,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -18991,6 +19440,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -19049,6 +19499,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -19072,6 +19523,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -19130,6 +19582,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -19153,6 +19606,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -19211,6 +19665,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -19234,6 +19689,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -19292,6 +19748,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -19315,6 +19772,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -19373,6 +19831,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -19396,6 +19855,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -19454,6 +19914,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -19477,6 +19938,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -19535,6 +19997,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -19558,6 +20021,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -19616,6 +20080,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -19639,6 +20104,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -19697,6 +20163,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -19720,6 +20187,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -19778,6 +20246,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -19801,6 +20270,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -19859,6 +20329,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -19882,6 +20353,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -19940,6 +20412,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -19963,6 +20436,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -20021,6 +20495,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -20044,6 +20519,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -20102,6 +20578,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -20125,6 +20602,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -20183,6 +20661,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -20206,6 +20685,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -20264,6 +20744,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -20287,6 +20768,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -20345,6 +20827,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -20368,6 +20851,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -20426,6 +20910,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -20449,6 +20934,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -20507,6 +20993,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -20530,6 +21017,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -20588,6 +21076,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -20611,6 +21100,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -20669,6 +21159,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -20692,6 +21183,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -20750,6 +21242,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -20773,6 +21266,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -20831,6 +21325,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -20854,6 +21349,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -20912,6 +21408,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -20935,6 +21432,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -20993,6 +21491,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -21016,6 +21515,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -21074,6 +21574,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -21097,6 +21598,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -21155,6 +21657,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -21178,6 +21681,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -21236,6 +21740,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -21259,6 +21764,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -21317,6 +21823,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -21340,6 +21847,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -21398,6 +21906,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -21421,6 +21930,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -21479,6 +21989,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -21502,6 +22013,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -21560,6 +22072,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -21583,6 +22096,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -21641,6 +22155,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -21664,6 +22179,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -21722,6 +22238,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -21745,6 +22262,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -21803,6 +22321,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -21826,6 +22345,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -21884,6 +22404,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -21907,6 +22428,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -21965,6 +22487,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -21988,6 +22511,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -22046,6 +22570,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -22069,6 +22594,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -22127,6 +22653,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -22150,6 +22677,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -22208,6 +22736,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -22231,6 +22760,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -22289,6 +22819,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -22312,6 +22843,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -22370,6 +22902,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -22393,6 +22926,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -22451,6 +22985,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -22474,6 +23009,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -22532,6 +23068,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -22555,6 +23092,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -22613,6 +23151,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -22636,6 +23175,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -22694,6 +23234,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -22717,6 +23258,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -22775,6 +23317,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -22798,6 +23341,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -22856,6 +23400,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -22879,6 +23424,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -22937,6 +23483,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -22960,6 +23507,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -23018,6 +23566,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -23041,6 +23590,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -23099,6 +23649,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -23122,6 +23673,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -23180,6 +23732,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -23203,6 +23756,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -23261,6 +23815,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -23284,6 +23839,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -23342,6 +23898,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -23365,6 +23922,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -23423,6 +23981,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -23446,6 +24005,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -23504,6 +24064,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -23527,6 +24088,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -23585,6 +24147,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -23608,6 +24171,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -23666,6 +24230,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -23689,6 +24254,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -23747,6 +24313,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -23770,6 +24337,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -23828,6 +24396,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -23851,6 +24420,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -23909,6 +24479,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -23932,6 +24503,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -23990,6 +24562,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -24013,6 +24586,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -24071,6 +24645,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -24094,6 +24669,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -24152,6 +24728,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -24175,6 +24752,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -24233,6 +24811,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -24256,6 +24835,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -24314,6 +24894,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -24337,6 +24918,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -24395,6 +24977,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -24418,6 +25001,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -24476,6 +25060,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -24499,6 +25084,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -24557,6 +25143,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -24580,6 +25167,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -24638,6 +25226,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -24661,6 +25250,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -24719,6 +25309,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -24742,6 +25333,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -24800,6 +25392,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -24823,6 +25416,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -24881,6 +25475,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -24904,6 +25499,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -24962,6 +25558,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -24985,6 +25582,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -25043,6 +25641,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -25066,6 +25665,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -25124,6 +25724,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -25147,6 +25748,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -25205,6 +25807,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -25228,6 +25831,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -25286,6 +25890,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -25309,6 +25914,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -25367,6 +25973,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -25390,6 +25997,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -25448,6 +26056,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -25471,6 +26080,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -25529,6 +26139,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -25552,6 +26163,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -25610,6 +26222,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -25633,6 +26246,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -25691,6 +26305,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -25714,6 +26329,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -25772,6 +26388,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -25795,6 +26412,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -25853,6 +26471,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -25876,6 +26495,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -25934,6 +26554,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -25957,6 +26578,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -26015,6 +26637,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -26038,6 +26661,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -26096,6 +26720,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -26119,6 +26744,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -26177,6 +26803,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -26200,6 +26827,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -26258,6 +26886,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -26281,6 +26910,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -26339,6 +26969,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -26362,6 +26993,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -26420,6 +27052,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -26443,6 +27076,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -26501,6 +27135,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -26524,6 +27159,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -26582,6 +27218,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -26605,6 +27242,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -26663,6 +27301,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -26686,6 +27325,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -26744,6 +27384,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -26767,6 +27408,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -26825,6 +27467,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -26848,6 +27491,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -26906,6 +27550,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -26929,6 +27574,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -26987,6 +27633,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -27010,6 +27657,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -27068,6 +27716,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -27091,6 +27740,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -27149,6 +27799,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -27172,6 +27823,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -27230,6 +27882,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -27253,6 +27906,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -27311,6 +27965,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -27334,6 +27989,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -27392,6 +28048,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -27415,6 +28072,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -27473,6 +28131,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -27496,6 +28155,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -27554,6 +28214,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -27577,6 +28238,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -27635,6 +28297,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -27658,6 +28321,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -27716,6 +28380,7 @@
             "eligible": false,
             "level": "candidate/unverified",
             "reasons": [
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -27739,6 +28404,7 @@
         "policy_version": "upstream-preferred-v1",
         "reasons": [
           "not_upstream_preferred",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -27799,6 +28465,7 @@
             "reasons": [
               "invalid_packet_evidence",
               "positive_loss",
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -27824,6 +28491,7 @@
           "invalid_packet_evidence",
           "not_upstream_preferred",
           "positive_loss",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -27884,6 +28552,7 @@
             "reasons": [
               "invalid_packet_evidence",
               "positive_loss",
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -27909,6 +28578,7 @@
           "invalid_packet_evidence",
           "not_upstream_preferred",
           "positive_loss",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -27969,6 +28639,7 @@
             "reasons": [
               "invalid_packet_evidence",
               "positive_loss",
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -27994,6 +28665,7 @@
           "invalid_packet_evidence",
           "not_upstream_preferred",
           "positive_loss",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -28054,6 +28726,7 @@
             "reasons": [
               "invalid_packet_evidence",
               "positive_loss",
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -28079,6 +28752,7 @@
           "invalid_packet_evidence",
           "not_upstream_preferred",
           "positive_loss",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -28139,6 +28813,7 @@
             "reasons": [
               "invalid_packet_evidence",
               "positive_loss",
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -28164,6 +28839,7 @@
           "invalid_packet_evidence",
           "not_upstream_preferred",
           "positive_loss",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -28224,6 +28900,7 @@
             "reasons": [
               "invalid_packet_evidence",
               "positive_loss",
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -28249,6 +28926,7 @@
           "invalid_packet_evidence",
           "not_upstream_preferred",
           "positive_loss",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -28309,6 +28987,7 @@
             "reasons": [
               "invalid_packet_evidence",
               "positive_loss",
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -28334,6 +29013,7 @@
           "invalid_packet_evidence",
           "not_upstream_preferred",
           "positive_loss",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -28394,6 +29074,7 @@
             "reasons": [
               "invalid_packet_evidence",
               "positive_loss",
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -28419,6 +29100,7 @@
           "invalid_packet_evidence",
           "not_upstream_preferred",
           "positive_loss",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -28479,6 +29161,7 @@
             "reasons": [
               "invalid_packet_evidence",
               "positive_loss",
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -28504,6 +29187,7 @@
           "invalid_packet_evidence",
           "not_upstream_preferred",
           "positive_loss",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -28564,6 +29248,7 @@
             "reasons": [
               "invalid_packet_evidence",
               "positive_loss",
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -28589,6 +29274,7 @@
           "invalid_packet_evidence",
           "not_upstream_preferred",
           "positive_loss",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -28649,6 +29335,7 @@
             "reasons": [
               "invalid_packet_evidence",
               "positive_loss",
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -28674,6 +29361,7 @@
           "invalid_packet_evidence",
           "not_upstream_preferred",
           "positive_loss",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -28734,6 +29422,7 @@
             "reasons": [
               "invalid_packet_evidence",
               "positive_loss",
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -28759,6 +29448,7 @@
           "invalid_packet_evidence",
           "not_upstream_preferred",
           "positive_loss",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -28819,6 +29509,7 @@
             "reasons": [
               "invalid_packet_evidence",
               "positive_loss",
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -28844,6 +29535,7 @@
           "invalid_packet_evidence",
           "not_upstream_preferred",
           "positive_loss",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -28904,6 +29596,7 @@
             "reasons": [
               "invalid_packet_evidence",
               "positive_loss",
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -28929,6 +29622,7 @@
           "invalid_packet_evidence",
           "not_upstream_preferred",
           "positive_loss",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -28989,6 +29683,7 @@
             "reasons": [
               "invalid_packet_evidence",
               "positive_loss",
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -29014,6 +29709,7 @@
           "invalid_packet_evidence",
           "not_upstream_preferred",
           "positive_loss",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -29074,6 +29770,7 @@
             "reasons": [
               "invalid_packet_evidence",
               "positive_loss",
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -29099,6 +29796,7 @@
           "invalid_packet_evidence",
           "not_upstream_preferred",
           "positive_loss",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -29159,6 +29857,7 @@
             "reasons": [
               "invalid_packet_evidence",
               "positive_loss",
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -29184,6 +29883,7 @@
           "invalid_packet_evidence",
           "not_upstream_preferred",
           "positive_loss",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -29244,6 +29944,7 @@
             "reasons": [
               "invalid_packet_evidence",
               "positive_loss",
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -29269,6 +29970,7 @@
           "invalid_packet_evidence",
           "not_upstream_preferred",
           "positive_loss",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -29329,6 +30031,7 @@
             "reasons": [
               "invalid_packet_evidence",
               "positive_loss",
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -29354,6 +30057,7 @@
           "invalid_packet_evidence",
           "not_upstream_preferred",
           "positive_loss",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -29414,6 +30118,7 @@
             "reasons": [
               "invalid_packet_evidence",
               "positive_loss",
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -29439,6 +30144,7 @@
           "invalid_packet_evidence",
           "not_upstream_preferred",
           "positive_loss",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -29499,6 +30205,7 @@
             "reasons": [
               "invalid_packet_evidence",
               "positive_loss",
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -29524,6 +30231,7 @@
           "invalid_packet_evidence",
           "not_upstream_preferred",
           "positive_loss",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -29584,6 +30292,7 @@
             "reasons": [
               "invalid_packet_evidence",
               "positive_loss",
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -29609,6 +30318,7 @@
           "invalid_packet_evidence",
           "not_upstream_preferred",
           "positive_loss",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -29669,6 +30379,7 @@
             "reasons": [
               "invalid_packet_evidence",
               "positive_loss",
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -29694,6 +30405,7 @@
           "invalid_packet_evidence",
           "not_upstream_preferred",
           "positive_loss",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -29754,6 +30466,7 @@
             "reasons": [
               "invalid_packet_evidence",
               "positive_loss",
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -29779,6 +30492,7 @@
           "invalid_packet_evidence",
           "not_upstream_preferred",
           "positive_loss",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
@@ -29839,6 +30553,7 @@
             "reasons": [
               "invalid_packet_evidence",
               "positive_loss",
+              "source_not_fresh",
               "zero_speed"
             ],
             "warnings": [
@@ -29864,6 +30579,7 @@
           "invalid_packet_evidence",
           "not_upstream_preferred",
           "positive_loss",
+          "source_not_fresh",
           "zero_speed"
         ],
         "warnings": [
