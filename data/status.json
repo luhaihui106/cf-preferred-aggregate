@@ -1,6 +1,6 @@
 {
   "adapter_count": 6,
-  "attempted_at": "2026-12-31T06:55:47Z",
+  "attempted_at": "2026-12-31T15:29:59Z",
   "candidate_counts": {
     "all-v4": 28,
     "all-v6": 463
@@ -15,7 +15,7 @@
     "version": "source-claimed-v1"
   },
   "cloudflare_ranges": {
-    "fetched_at": "2026-12-31T06:55:47Z",
+    "fetched_at": "2026-12-31T15:29:59Z",
     "networks": {
       "4": [
         "173.245.48.0/20",
@@ -47,7 +47,7 @@
     "state": "fresh"
   },
   "collection_ok": true,
-  "completed_at": "2026-12-31T06:55:49Z",
+  "completed_at": "2026-12-31T15:30:01Z",
   "contributing_provider_count": 3,
   "counts": {
     "all-v4": 28,
@@ -61,8 +61,8 @@
     "general-v4": 12,
     "general-v6": 0
   },
-  "dataset_generated_at": "2026-12-31T06:55:49Z",
-  "dataset_valid_until": "2027-01-01T06:55:48Z",
+  "dataset_generated_at": "2026-12-31T15:30:01Z",
+  "dataset_valid_until": "2027-01-01T15:30:00Z",
   "excluded_records": 463,
   "exclusion_reasons": {
     "invalid_packet_evidence": 38,
@@ -71,25 +71,25 @@
     "zero_speed": 463
   },
   "file_sha256": {
-    "all-v4.txt": "3f99bba11bf0ec4c40b97f36419c35599788ff6853cc5e8953aaf3cfdc80c0b5",
+    "all-v4.txt": "01f99512b6aba1d4589609a3413fe063733f5329bd76319ebc1832e2d23c68db",
     "all-v6.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "candidates-v4.txt": "3f99bba11bf0ec4c40b97f36419c35599788ff6853cc5e8953aaf3cfdc80c0b5",
+    "candidates-v4.txt": "01f99512b6aba1d4589609a3413fe063733f5329bd76319ebc1832e2d23c68db",
     "candidates-v6.txt": "65242650957b36f686907c0ddf7229cfea0a67a1b64ecc0df6955347cb9a8ecb",
-    "candidates.json": "8a25d1c6b61e5e7d91bb45e077c6f6af63030cebc8dab257c8c0e607ef3e618b",
+    "candidates.json": "27b9ec3f8e82babf19dde5ce1ca906211967a9a9ea53895d41aacbc7ed848f65",
     "cmcc-v4.txt": "2cd76fbdc91926ab72daebfdb1fa9e1e54ff0216f3bdd6aa33d95f9ae8862431",
     "cmcc-v6.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "ct-v4.txt": "742a39b7837037615bca71ae54e3788bfe02f87c4ad23ee366ddf71b7bdb6016",
     "ct-v6.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "cu-v4.txt": "9123c1d345940ab2fab414290393be0e2c251d4277a3900d1838a2bccff52622",
     "cu-v6.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "general-v4.txt": "d7f963b602a445c436a463378d161660ba5cc66a9abce1d42d98041af6163bc3",
+    "general-v4.txt": "bbc2b13b07e1ecaf36a4915a032c3c2a2d2dfe0c586daa186caddac84cb8507d",
     "general-v6.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "last-good-candidates.json": "8a25d1c6b61e5e7d91bb45e077c6f6af63030cebc8dab257c8c0e607ef3e618b",
+    "last-good-candidates.json": "27b9ec3f8e82babf19dde5ce1ca906211967a9a9ea53895d41aacbc7ed848f65",
     "policy.json": "7352a7c944030c92ff0c6497634b4d6ac45b65e0722a41beaab10417cf15bf91",
-    "recommended-v4.txt": "3f99bba11bf0ec4c40b97f36419c35599788ff6853cc5e8953aaf3cfdc80c0b5",
+    "recommended-v4.txt": "01f99512b6aba1d4589609a3413fe063733f5329bd76319ebc1832e2d23c68db",
     "recommended-v6.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "records.json": "a8c163895e9932ccdefcb8152ee87f860b141582841dfac867fd13fdaa700f9e",
-    "sources.json": "1741380434cbed846eba060e2af22b3499d07c496028cb8506d541055ba23a2d"
+    "records.json": "a767003181e626bbaa8da662cd65e15a3f98dc4efe530381c516e124e661f5e0",
+    "sources.json": "5008f72704f74a9374ab8ca37a30480acc2f50f218eb0df6fc75afddf61a0f29"
   },
   "fresh_provider_count": 3,
   "independently_verified_records": 0,
@@ -113,18 +113,18 @@
     "unknown_speed": 18
   },
   "recommendation_state": "upstream-preferred",
-  "recommendation_valid_until": "2027-01-01T06:55:48Z",
+  "recommendation_valid_until": "2027-01-01T15:30:00Z",
   "recommended_provider_count": 3,
   "schema_version": 3,
   "sources": {
     "cf-speed-dns-v4": {
       "accepted_rows": 2,
-      "attempted_at": "2026-12-31T06:55:47Z",
+      "attempted_at": "2026-12-31T15:29:59Z",
       "carrier": "general",
       "default_eligible_records": 2,
       "exclusion_reasons": {},
       "family": 4,
-      "fetched_at": "2026-12-31T06:55:48Z",
+      "fetched_at": "2026-12-31T15:30:00Z",
       "id": "cf-speed-dns-v4",
       "input_rows": 2,
       "kind": "published_preferred_shortlist",
@@ -155,12 +155,12 @@
     },
     "cmliussss-cmcc": {
       "accepted_rows": 8,
-      "attempted_at": "2026-12-31T06:55:47Z",
+      "attempted_at": "2026-12-31T15:29:59Z",
       "carrier": "cmcc",
       "default_eligible_records": 8,
       "exclusion_reasons": {},
       "family": 4,
-      "fetched_at": "2026-12-31T06:55:49Z",
+      "fetched_at": "2026-12-31T15:30:01Z",
       "id": "cmliussss-cmcc",
       "input_rows": 8,
       "kind": "provider_labelled_candidates",
@@ -191,12 +191,12 @@
     },
     "cmliussss-ct": {
       "accepted_rows": 4,
-      "attempted_at": "2026-12-31T06:55:47Z",
+      "attempted_at": "2026-12-31T15:29:59Z",
       "carrier": "ct",
       "default_eligible_records": 4,
       "exclusion_reasons": {},
       "family": 4,
-      "fetched_at": "2026-12-31T06:55:49Z",
+      "fetched_at": "2026-12-31T15:30:01Z",
       "id": "cmliussss-ct",
       "input_rows": 6,
       "kind": "provider_labelled_candidates",
@@ -227,12 +227,12 @@
     },
     "cmliussss-cu": {
       "accepted_rows": 4,
-      "attempted_at": "2026-12-31T06:55:47Z",
+      "attempted_at": "2026-12-31T15:29:59Z",
       "carrier": "cu",
       "default_eligible_records": 4,
       "exclusion_reasons": {},
       "family": 4,
-      "fetched_at": "2026-12-31T06:55:49Z",
+      "fetched_at": "2026-12-31T15:30:01Z",
       "id": "cmliussss-cu",
       "input_rows": 4,
       "kind": "provider_labelled_candidates",
@@ -263,12 +263,12 @@
     },
     "ipdb-v4": {
       "accepted_rows": 10,
-      "attempted_at": "2026-12-31T06:55:47Z",
+      "attempted_at": "2026-12-31T15:29:59Z",
       "carrier": "general",
       "default_eligible_records": 10,
       "exclusion_reasons": {},
       "family": 4,
-      "fetched_at": "2026-12-31T06:55:48Z",
+      "fetched_at": "2026-12-31T15:30:00Z",
       "id": "ipdb-v4",
       "input_rows": 10,
       "kind": "published_metric_table_with_shortlist",
@@ -304,7 +304,7 @@
     },
     "ipdb-v6": {
       "accepted_rows": 463,
-      "attempted_at": "2026-12-31T06:55:47Z",
+      "attempted_at": "2026-12-31T15:29:59Z",
       "carrier": "general",
       "default_eligible_records": 0,
       "exclusion_reasons": {
@@ -313,7 +313,7 @@
         "zero_speed": 463
       },
       "family": 6,
-      "fetched_at": "2026-12-31T06:55:48Z",
+      "fetched_at": "2026-12-31T15:30:00Z",
       "id": "ipdb-v6",
       "input_rows": 463,
       "kind": "published_metric_table_with_shortlist",
