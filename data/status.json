@@ -1,6 +1,6 @@
 {
   "adapter_count": 6,
-  "attempted_at": "2027-01-02T01:21:19Z",
+  "attempted_at": "2027-01-02T07:58:58Z",
   "candidate_counts": {
     "all-v4": 36,
     "all-v6": 463
@@ -15,7 +15,7 @@
     "version": "source-claimed-v1"
   },
   "cloudflare_ranges": {
-    "fetched_at": "2027-01-02T01:21:19Z",
+    "fetched_at": "2027-01-02T07:58:58Z",
     "networks": {
       "4": [
         "173.245.48.0/20",
@@ -47,7 +47,7 @@
     "state": "fresh"
   },
   "collection_ok": true,
-  "completed_at": "2027-01-02T01:21:21Z",
+  "completed_at": "2027-01-02T07:59:00Z",
   "contributing_provider_count": 3,
   "counts": {
     "all-v4": 36,
@@ -61,8 +61,8 @@
     "general-v4": 20,
     "general-v6": 0
   },
-  "dataset_generated_at": "2027-01-02T01:21:21Z",
-  "dataset_valid_until": "2027-01-03T01:21:20Z",
+  "dataset_generated_at": "2027-01-02T07:59:00Z",
+  "dataset_valid_until": "2027-01-03T07:58:59Z",
   "excluded_records": 463,
   "exclusion_reasons": {
     "invalid_packet_evidence": 38,
@@ -75,7 +75,7 @@
     "all-v6.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "candidates-v4.txt": "bce6829595de9d341b0e330499fd808e7ac904fac66c69c52f2e368c5025bf8f",
     "candidates-v6.txt": "65242650957b36f686907c0ddf7229cfea0a67a1b64ecc0df6955347cb9a8ecb",
-    "candidates.json": "8229669605ec55f252fa9d876a45ed1f80cb328a22c331f02f5429638467fffc",
+    "candidates.json": "055c6c15fa0a77e3959a28e37c969fdfb89a3c27371ed0a4bf8f806ac09659a5",
     "cmcc-v4.txt": "2cd76fbdc91926ab72daebfdb1fa9e1e54ff0216f3bdd6aa33d95f9ae8862431",
     "cmcc-v6.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "ct-v4.txt": "742a39b7837037615bca71ae54e3788bfe02f87c4ad23ee366ddf71b7bdb6016",
@@ -84,12 +84,12 @@
     "cu-v6.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "general-v4.txt": "1dc79fb45d6e0c667ce85c9f9b75a1542eae56be27672b5f7d699ff5c0945683",
     "general-v6.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "last-good-candidates.json": "8229669605ec55f252fa9d876a45ed1f80cb328a22c331f02f5429638467fffc",
+    "last-good-candidates.json": "055c6c15fa0a77e3959a28e37c969fdfb89a3c27371ed0a4bf8f806ac09659a5",
     "policy.json": "7352a7c944030c92ff0c6497634b4d6ac45b65e0722a41beaab10417cf15bf91",
     "recommended-v4.txt": "bce6829595de9d341b0e330499fd808e7ac904fac66c69c52f2e368c5025bf8f",
     "recommended-v6.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "records.json": "adf6d168fb6856b6c6b8d7ad6a364f7f166c491707abe0ead84f4e8f94e83b2c",
-    "sources.json": "59b82d1a425980d751c33ef449b4ab67b204aa70cb6d1af2c3c8109e62065638"
+    "records.json": "df8b97c7d0747d05343ae68cd6ded7c6cf4b4b949815ddde0373bde8674f87c9",
+    "sources.json": "17c013e67645f19e845d0536fbf49d5f02060761c13c61f15d97f7ad672d48dc"
   },
   "fresh_provider_count": 3,
   "independently_verified_records": 0,
@@ -113,18 +113,18 @@
     "unknown_speed": 26
   },
   "recommendation_state": "upstream-preferred",
-  "recommendation_valid_until": "2027-01-03T01:21:20Z",
+  "recommendation_valid_until": "2027-01-03T07:58:59Z",
   "recommended_provider_count": 3,
   "schema_version": 3,
   "sources": {
     "cf-speed-dns-v4": {
       "accepted_rows": 10,
-      "attempted_at": "2027-01-02T01:21:19Z",
+      "attempted_at": "2027-01-02T07:58:58Z",
       "carrier": "general",
       "default_eligible_records": 10,
       "exclusion_reasons": {},
       "family": 4,
-      "fetched_at": "2027-01-02T01:21:20Z",
+      "fetched_at": "2027-01-02T07:58:59Z",
       "id": "cf-speed-dns-v4",
       "input_rows": 10,
       "kind": "published_preferred_shortlist",
@@ -155,12 +155,12 @@
     },
     "cmliussss-cmcc": {
       "accepted_rows": 8,
-      "attempted_at": "2027-01-02T01:21:19Z",
+      "attempted_at": "2027-01-02T07:58:58Z",
       "carrier": "cmcc",
       "default_eligible_records": 8,
       "exclusion_reasons": {},
       "family": 4,
-      "fetched_at": "2027-01-02T01:21:21Z",
+      "fetched_at": "2027-01-02T07:59:00Z",
       "id": "cmliussss-cmcc",
       "input_rows": 8,
       "kind": "provider_labelled_candidates",
@@ -191,12 +191,12 @@
     },
     "cmliussss-ct": {
       "accepted_rows": 4,
-      "attempted_at": "2027-01-02T01:21:19Z",
+      "attempted_at": "2027-01-02T07:58:58Z",
       "carrier": "ct",
       "default_eligible_records": 4,
       "exclusion_reasons": {},
       "family": 4,
-      "fetched_at": "2027-01-02T01:21:21Z",
+      "fetched_at": "2027-01-02T07:59:00Z",
       "id": "cmliussss-ct",
       "input_rows": 6,
       "kind": "provider_labelled_candidates",
@@ -227,12 +227,12 @@
     },
     "cmliussss-cu": {
       "accepted_rows": 4,
-      "attempted_at": "2027-01-02T01:21:19Z",
+      "attempted_at": "2027-01-02T07:58:58Z",
       "carrier": "cu",
       "default_eligible_records": 4,
       "exclusion_reasons": {},
       "family": 4,
-      "fetched_at": "2027-01-02T01:21:21Z",
+      "fetched_at": "2027-01-02T07:59:00Z",
       "id": "cmliussss-cu",
       "input_rows": 4,
       "kind": "provider_labelled_candidates",
@@ -263,12 +263,12 @@
     },
     "ipdb-v4": {
       "accepted_rows": 10,
-      "attempted_at": "2027-01-02T01:21:19Z",
+      "attempted_at": "2027-01-02T07:58:58Z",
       "carrier": "general",
       "default_eligible_records": 10,
       "exclusion_reasons": {},
       "family": 4,
-      "fetched_at": "2027-01-02T01:21:20Z",
+      "fetched_at": "2027-01-02T07:58:59Z",
       "id": "ipdb-v4",
       "input_rows": 10,
       "kind": "published_metric_table_with_shortlist",
@@ -304,7 +304,7 @@
     },
     "ipdb-v6": {
       "accepted_rows": 463,
-      "attempted_at": "2027-01-02T01:21:19Z",
+      "attempted_at": "2027-01-02T07:58:58Z",
       "carrier": "general",
       "default_eligible_records": 0,
       "exclusion_reasons": {
@@ -313,7 +313,7 @@
         "zero_speed": 463
       },
       "family": 6,
-      "fetched_at": "2027-01-02T01:21:20Z",
+      "fetched_at": "2027-01-02T07:58:59Z",
       "id": "ipdb-v6",
       "input_rows": 463,
       "kind": "published_metric_table_with_shortlist",
